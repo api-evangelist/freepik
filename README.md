@@ -72,18 +72,95 @@ Freepik is a leading platform that provides high-quality graphic resources for d
 
 Everything profiled for Freepik is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freepik/](https://apis.io/providers/freepik/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (77)
 
-- [Freepik Audio API](https://apis.io/apis/freepik/freepik-audio-api/) — Generate music and sound effects.
-- [Freepik Image Editing API](https://apis.io/apis/freepik/freepik-image-editing-api/) — Upscale, relight, restyle, or edit images.
-- [Freepik Image Generation API](https://apis.io/apis/freepik/freepik-image-generation-api/) — Generate images from text or reference inputs.
 - [Freepik Resources API](https://apis.io/apis/freepik/freepik-resources-api/) — Search Freepik's stock library.
-- [Freepik Tasks API](https://apis.io/apis/freepik/freepik-tasks-api/) — Poll asynchronous task status.
-- [Freepik Video Generation API](https://apis.io/apis/freepik/freepik-video-generation-api/) — Generate video from images or text.
+- [Freepik Advanced Custom Elements API](https://apis.io/apis/freepik/freepik-advanced-custom-elements-api/) — The advanced-custom-elements API from Freepik — 2 operation(s) for advanced-custom-elements.
+- [Freepik Analytics API](https://apis.io/apis/freepik/freepik-analytics-api/) — The Analytics API from Freepik — 6 operation(s) for analytics.
+- [Freepik Audio Isolation API](https://apis.io/apis/freepik/freepik-audio-isolation-api/) — The audio-isolation API from Freepik — 2 operation(s) for audio-isolation.
+- [Freepik Background Tasks API](https://apis.io/apis/freepik/freepik-background-tasks-api/) — The background_tasks API from Freepik — 23 operation(s) for background_tasks.
+- [Freepik Classifier API](https://apis.io/apis/freepik/freepik-classifier-api/) — The classifier API from Freepik — 1 operation(s) for classifier.
+- [Freepik Cloned Voices API](https://apis.io/apis/freepik/freepik-cloned-voices-api/) — The cloned-voices API from Freepik — 2 operation(s) for cloned-voices.
+- [Freepik Creations API](https://apis.io/apis/freepik/freepik-creations-api/) — The Creations API from Freepik — 1 operation(s) for creations.
+- [Freepik Flows API](https://apis.io/apis/freepik/freepik-flows-api/) — The flows API from Freepik — 5 operation(s) for flows.
+- [Freepik Icons API](https://apis.io/apis/freepik/freepik-icons-api/) — The Icons API from Freepik — 3 operation(s) for icons.
+- [Freepik Ideogram Image Edit API](https://apis.io/apis/freepik/freepik-ideogram-image-edit-api/) — The ideogram-image-edit API from Freepik — 2 operation(s) for ideogram-image-edit.
+- [Freepik Image Change Camera API](https://apis.io/apis/freepik/freepik-image-change-camera-api/) — The image-change-camera API from Freepik — 2 operation(s) for image-change-camera.
+- [Freepik Image Expand API](https://apis.io/apis/freepik/freepik-image-expand-api/) — The image-expand API from Freepik — 6 operation(s) for image-expand.
+- [Freepik Image Relight API](https://apis.io/apis/freepik/freepik-image-relight-api/) — The image-relight API from Freepik — 2 operation(s) for image-relight.
+- [Freepik Image Style Transfer API](https://apis.io/apis/freepik/freepik-image-style-transfer-api/) — The image-style-transfer API from Freepik — 2 operation(s) for image-style-transfer.
+- [Freepik Image To Prompt API](https://apis.io/apis/freepik/freepik-image-to-prompt-api/) — The image-to-prompt API from Freepik — 2 operation(s) for image-to-prompt.
+- [Freepik Image To Video API](https://apis.io/apis/freepik/freepik-image-to-video-api/) — The image-to-video API from Freepik — 99 operation(s) for image-to-video.
+- [Freepik Image Upscaler API](https://apis.io/apis/freepik/freepik-image-upscaler-api/) — The image-upscaler API from Freepik — 2 operation(s) for image-upscaler.
+- [Freepik Improve Prompt API](https://apis.io/apis/freepik/freepik-improve-prompt-api/) — The improve-prompt API from Freepik — 2 operation(s) for improve-prompt.
+- [Freepik Kling 4k I2v API](https://apis.io/apis/freepik/freepik-kling-4k-i2v-api/) — The kling-4k-i2v API from Freepik — 2 operation(s) for kling-4k-i2v.
+- [Freepik Kling 4k T2v API](https://apis.io/apis/freepik/freepik-kling-4k-t2v-api/) — The kling-4k-t2v API from Freepik — 2 operation(s) for kling-4k-t2v.
+- [Freepik Kling O1 API](https://apis.io/apis/freepik/freepik-kling-o1-api/) — The kling-o1 API from Freepik — 2 operation(s) for kling-o1.
+- [Freepik Kling O1 Pro API](https://apis.io/apis/freepik/freepik-kling-o1-pro-api/) — The kling-o1-pro API from Freepik — 1 operation(s) for kling-o1-pro.
+- [Freepik Kling O1 Pro Video Reference API](https://apis.io/apis/freepik/freepik-kling-o1-pro-video-reference-api/) — The kling-o1-pro-video-reference API from Freepik — 1 operation(s) for kling-o1-pro-video-reference.
+- [Freepik Kling O1 Std API](https://apis.io/apis/freepik/freepik-kling-o1-std-api/) — The kling-o1-std API from Freepik — 1 operation(s) for kling-o1-std.
+- [Freepik Kling O1 Std Video Reference API](https://apis.io/apis/freepik/freepik-kling-o1-std-video-reference-api/) — The kling-o1-std-video-reference API from Freepik — 1 operation(s) for kling-o1-std-video-reference.
+- [Freepik Kling V2 6 API](https://apis.io/apis/freepik/freepik-kling-v2-6-api/) — The kling-v2-6 API from Freepik — 2 operation(s) for kling-v2-6.
+- [Freepik Kling V2 6 Motion Control Pro API](https://apis.io/apis/freepik/freepik-kling-v2-6-motion-control-pro-api/) — The kling-v2-6-motion-control-pro API from Freepik — 1 operation(s) for kling-v2-6-motion-control-pro.
+- [Freepik Kling V2 6 Motion Control Std API](https://apis.io/apis/freepik/freepik-kling-v2-6-motion-control-std-api/) — The kling-v2-6-motion-control-std API from Freepik — 1 operation(s) for kling-v2-6-motion-control-std.
+- [Freepik Kling V2 6 Pro API](https://apis.io/apis/freepik/freepik-kling-v2-6-pro-api/) — The kling-v2-6-pro API from Freepik — 1 operation(s) for kling-v2-6-pro.
+- [Freepik Kling V3 API](https://apis.io/apis/freepik/freepik-kling-v3-api/) — The kling-v3 API from Freepik — 2 operation(s) for kling-v3.
+- [Freepik Kling V3 Motion Control Pro API](https://apis.io/apis/freepik/freepik-kling-v3-motion-control-pro-api/) — The kling-v3-motion-control-pro API from Freepik — 2 operation(s) for kling-v3-motion-control-pro.
+- [Freepik Kling V3 Motion Control Std API](https://apis.io/apis/freepik/freepik-kling-v3-motion-control-std-api/) — The kling-v3-motion-control-std API from Freepik — 2 operation(s) for kling-v3-motion-control-std.
+- [Freepik Kling V3 Omni 4k API](https://apis.io/apis/freepik/freepik-kling-v3-omni-4k-api/) — The kling-v3-omni-4k API from Freepik — 1 operation(s) for kling-v3-omni-4k.
+- [Freepik Kling V3 Omni API](https://apis.io/apis/freepik/freepik-kling-v3-omni-api/) — The kling-v3-omni API from Freepik — 2 operation(s) for kling-v3-omni.
+- [Freepik Kling V3 Omni Pro API](https://apis.io/apis/freepik/freepik-kling-v3-omni-pro-api/) — The kling-v3-omni-pro API from Freepik — 1 operation(s) for kling-v3-omni-pro.
+- [Freepik Kling V3 Omni Pro R2v API](https://apis.io/apis/freepik/freepik-kling-v3-omni-pro-r2v-api/) — The kling-v3-omni-pro-r2v API from Freepik — 1 operation(s) for kling-v3-omni-pro-r2v.
+- [Freepik Kling V3 Omni R2v API](https://apis.io/apis/freepik/freepik-kling-v3-omni-r2v-api/) — The kling-v3-omni-r2v API from Freepik — 2 operation(s) for kling-v3-omni-r2v.
+- [Freepik Kling V3 Omni Std API](https://apis.io/apis/freepik/freepik-kling-v3-omni-std-api/) — The kling-v3-omni-std API from Freepik — 1 operation(s) for kling-v3-omni-std.
+- [Freepik Kling V3 Omni Std R2v API](https://apis.io/apis/freepik/freepik-kling-v3-omni-std-r2v-api/) — The kling-v3-omni-std-r2v API from Freepik — 1 operation(s) for kling-v3-omni-std-r2v.
+- [Freepik Kling V3 Pro API](https://apis.io/apis/freepik/freepik-kling-v3-pro-api/) — The kling-v3-pro API from Freepik — 1 operation(s) for kling-v3-pro.
+- [Freepik Kling V3 Std API](https://apis.io/apis/freepik/freepik-kling-v3-std-api/) — The kling-v3-std API from Freepik — 1 operation(s) for kling-v3-std.
+- [Freepik Kling V3 Turbo I2v 1080p API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-i2v-1080p-api/) — The kling-v3-turbo-i2v-1080p API from Freepik — 1 operation(s) for kling-v3-turbo-i2v-1080p.
+- [Freepik Kling V3 Turbo I2v 720p API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-i2v-720p-api/) — The kling-v3-turbo-i2v-720p API from Freepik — 1 operation(s) for kling-v3-turbo-i2v-720p.
+- [Freepik Kling V3 Turbo I2v API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-i2v-api/) — The kling-v3-turbo-i2v API from Freepik — 2 operation(s) for kling-v3-turbo-i2v.
+- [Freepik Kling V3 Turbo T2v 1080p API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-t2v-1080p-api/) — The kling-v3-turbo-t2v-1080p API from Freepik — 1 operation(s) for kling-v3-turbo-t2v-1080p.
+- [Freepik Kling V3 Turbo T2v 720p API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-t2v-720p-api/) — The kling-v3-turbo-t2v-720p API from Freepik — 1 operation(s) for kling-v3-turbo-t2v-720p.
+- [Freepik Kling V3 Turbo T2v API](https://apis.io/apis/freepik/freepik-kling-v3-turbo-t2v-api/) — The kling-v3-turbo-t2v API from Freepik — 2 operation(s) for kling-v3-turbo-t2v.
+- [Freepik Lip Sync API](https://apis.io/apis/freepik/freepik-lip-sync-api/) — The lip-sync API from Freepik — 6 operation(s) for lip-sync.
+- [Freepik Loras API](https://apis.io/apis/freepik/freepik-loras-api/) — The loras API from Freepik — 3 operation(s) for loras.
+- [Freepik Music API](https://apis.io/apis/freepik/freepik-music-api/) — The Music API from Freepik — 3 operation(s) for music.
+- [Freepik Music Generation API](https://apis.io/apis/freepik/freepik-music-generation-api/) — The music-generation API from Freepik — 4 operation(s) for music-generation.
+- [Freepik Mystic API](https://apis.io/apis/freepik/freepik-mystic-api/) — The mystic API from Freepik — 2 operation(s) for mystic.
+- [Freepik Reference To Video API](https://apis.io/apis/freepik/freepik-reference-to-video-api/) — The reference-to-video API from Freepik — 12 operation(s) for reference-to-video.
+- [Freepik Reimagine Flux API](https://apis.io/apis/freepik/freepik-reimagine-flux-api/) — The reimagine-flux API from Freepik — 1 operation(s) for reimagine-flux.
+- [Freepik Remove Background API](https://apis.io/apis/freepik/freepik-remove-background-api/) — The remove-background API from Freepik — 1 operation(s) for remove-background.
+- [Freepik Skin Enhancer API](https://apis.io/apis/freepik/freepik-skin-enhancer-api/) — The skin-enhancer API from Freepik — 5 operation(s) for skin-enhancer.
+- [Freepik Sound Effects API](https://apis.io/apis/freepik/freepik-sound-effects-api/) — The Sound Effects API from Freepik — 5 operation(s) for sound effects.
+- [Freepik Text to icon API](https://apis.io/apis/freepik/freepik-text-to-icon-api/) — The Text to icon API from Freepik — 3 operation(s) for text to icon.
+- [Freepik Text To Image API](https://apis.io/apis/freepik/freepik-text-to-image-api/) — The text-to-image API from Freepik — 67 operation(s) for text-to-image.
+- [Freepik Text To Video API](https://apis.io/apis/freepik/freepik-text-to-video-api/) — The text-to-video API from Freepik — 34 operation(s) for text-to-video.
+- [Freepik Uploads API](https://apis.io/apis/freepik/freepik-uploads-api/) — The uploads API from Freepik — 2 operation(s) for uploads.
+- [Freepik Upscaler Precision API](https://apis.io/apis/freepik/freepik-upscaler-precision-api/) — The upscaler-precision API from Freepik — 4 operation(s) for upscaler-precision.
+- [Freepik Video API](https://apis.io/apis/freepik/freepik-video-api/) — The video API from Freepik — 74 operation(s) for video.
+- [Freepik Video Edit API](https://apis.io/apis/freepik/freepik-video-edit-api/) — The video-edit API from Freepik — 4 operation(s) for video-edit.
+- [Freepik Video Upscaler API](https://apis.io/apis/freepik/freepik-video-upscaler-api/) — The video-upscaler API from Freepik — 3 operation(s) for video-upscaler.
+- [Freepik Video Upscaler Precision API](https://apis.io/apis/freepik/freepik-video-upscaler-precision-api/) — The video-upscaler-precision API from Freepik — 2 operation(s) for video-upscaler-precision.
+- [Freepik Video Upscaler Topaz API](https://apis.io/apis/freepik/freepik-video-upscaler-topaz-api/) — The video-upscaler-topaz API from Freepik — 2 operation(s) for video-upscaler-topaz.
+- [Freepik Videos API](https://apis.io/apis/freepik/freepik-videos-api/) — The Videos API from Freepik — 4 operation(s) for videos.
+- [Freepik Voiceover API](https://apis.io/apis/freepik/freepik-voiceover-api/) — The voiceover API from Freepik — 2 operation(s) for voiceover.
+- [Freepik API keys API](https://apis.io/apis/freepik/freepik-api-keys-api/) — API keys of your team.
+- [Freepik Audit logs API](https://apis.io/apis/freepik/freepik-audit-logs-api/) — Audit-log events and reports.
+- [Freepik Budgets API](https://apis.io/apis/freepik/freepik-budgets-api/) — Credit limits and the total budget.
+- [Freepik Groups API](https://apis.io/apis/freepik/freepik-groups-api/) — Groups of your team.
+- [Freepik Members API](https://apis.io/apis/freepik/freepik-members-api/) — Members and invitations of your team.
+- [Freepik Permissions API](https://apis.io/apis/freepik/freepik-permissions-api/) — Tool permissions of the organization, groups and members.
+- [Freepik Stock audio API](https://apis.io/apis/freepik/freepik-stock-audio-api/) — The Stock audio API from Freepik, for stock audio.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Freepik Webhooks](https://apis.io/asyncapis/freepik/freepik-webhooks/)
 
 #### MCP servers (1)
 
@@ -97,6 +174,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Freepik Agentic Access](https://apis.io/agentic-access/freepik/freepik-agentic-access/)
 
+#### JSON Schema (114)
+
+The data models the API reads and writes.
+
+- [advanced-custom-elements-request](https://apis.io/schemas/freepik/freepik-advanced-custom-elements-request/)
+- [apply_style_transfer_to_image_200_response](https://apis.io/schemas/freepik/freepik-apply-style-transfer-to-image-200-response/)
+- [change-camera-request](https://apis.io/schemas/freepik/freepik-change-camera-request/)
+- [classifier-request](https://apis.io/schemas/freepik/freepik-classifier-request/)
+- [create_cloned_voice_202_response](https://apis.io/schemas/freepik/freepik-create-cloned-voice-202-response/)
+- [create_cloned_voice_request](https://apis.io/schemas/freepik/freepik-create-cloned-voice-request/)
+- [creative-request](https://apis.io/schemas/freepik/freepik-creative-request/)
+- [data-icon-download](https://apis.io/schemas/freepik/freepik-data-icon-download/)
+- [delete_cloned_voice_200_response](https://apis.io/schemas/freepik/freepik-delete-cloned-voice-200-response/)
+- [detect_ai_image_200_response](https://apis.io/schemas/freepik/freepik-detect-ai-image-200-response/)
+- [download_list](https://apis.io/schemas/freepik/freepik-download-list/)
+- [download_resource_by_id_200_response](https://apis.io/schemas/freepik/freepik-download-resource-by-id-200-response/)
+- [faithful-request](https://apis.io/schemas/freepik/freepik-faithful-request/)
+- [flexible-request](https://apis.io/schemas/freepik/freepik-flexible-request/)
+- [get_all_sound_effects_tasks_200_response](https://apis.io/schemas/freepik/freepik-get-all-sound-effects-tasks-200-response/)
+- [get_all_style_transfer_tasks_200_response](https://apis.io/schemas/freepik/freepik-get-all-style-transfer-tasks-200-response/)
+- [get_available_loras_list_200_response](https://apis.io/schemas/freepik/freepik-get-available-loras-list-200-response/)
+- [get_icon_detail_by_id_200_response](https://apis.io/schemas/freepik/freepik-get-icon-detail-by-id-200-response/)
+- [get_image_to_prompt_task_status_200_response](https://apis.io/schemas/freepik/freepik-get-image-to-prompt-task-status-200-response/)
+- [getRecentCreations_200_response](https://apis.io/schemas/freepik/freepik-get-recent-creations-200-response/)
+- [get_resource_detail_by_id_200_response](https://apis.io/schemas/freepik/freepik-get-resource-detail-by-id-200-response/)
+- [get_style_transfer_task_status_200_response](https://apis.io/schemas/freepik/freepik-get-style-transfer-task-status-200-response/)
+- [Image to Video - WAN 2.7](https://apis.io/schemas/freepik/freepik-i2v-request/)
+- [image-expand-ideogram-request](https://apis.io/schemas/freepik/freepik-image-expand-ideogram-request/)
+- [image-expand-request](https://apis.io/schemas/freepik/freepik-image-expand-request/)
+- …and 89 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Freepik Context](https://apis.io/jsonld/freepik/freepik-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -109,12 +223,19 @@ Postman and Open Collection request collections.
 - [Freepik / Magnific Audio Tasks API](https://apis.io/collections/freepik/open-freepik-tasks-api/)
 - [Freepik / Magnific Audio Video Generation API](https://apis.io/collections/freepik/open-freepik-video-generation-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Freepik API Rules](https://apis.io/rules/freepik/freepik-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Freepik Authentication](https://apis.io/security/freepik/freepik-authentication/)
 - [Freepik Domain Security](https://apis.io/security/freepik/freepik-domain-security/)
+- [Freepik Trust Center](https://apis.io/security/freepik/freepik-trust-center/)
 
 #### Plans and pricing (1)
 
@@ -140,22 +261,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.freepik.com/)
 - [Documentation](https://docs.freepik.com/)
+- [Getting started](https://docs.magnific.com/quickstart)
+- [API reference](https://docs.magnific.com/introduction)
+- [Compliance](https://trust.magnific.com/)
 - [GitHub](https://github.com/freepik-company)
 
 ## API Evangelist rating
 
-**Kin Score 27.4** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 49.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 61.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 29.5** — agent-ready
+**Agent readiness 37.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,8 +289,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -180,8 +304,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freepik/](https://apis.io/providers/freepik/).
 
