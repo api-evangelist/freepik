@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Freepik is a leading platform that provides high-quality graphic resources for designers, marketers, and creative professionals. Its developer platform (operated through Magnific) offers AI image, video, audio generation, image editing, and access to the Freepik stock library.
+Freepik is a leading platform that provides high-quality graphic resources for designers, marketers, and creative professionals. Its developer platform, operated through Magnific, offers AI-powered image, video, and audio generation, advanced image editing, and full access to the extensive Freepik stock library of illustrations, photos, vectors, and templates. The service supports both free and premium tiers, enabling seamless integration of visual assets into applications via robust APIs.
 
 **Areas:** Artificial Intelligence · Graphics · Illustrations · Image Generation · Photos · Video Generation
 
@@ -72,18 +72,15 @@ Freepik is a leading platform that provides high-quality graphic resources for d
 
 Everything profiled for Freepik is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freepik/](https://apis.io/providers/freepik/)** — or go straight to one of the APIs or properties below.
 
-### APIs (77)
+### APIs (78)
 
-- [Freepik Resources API](https://apis.io/apis/freepik/freepik-resources-api/) — Search Freepik's stock library.
 - [Freepik Advanced Custom Elements API](https://apis.io/apis/freepik/freepik-advanced-custom-elements-api/) — The advanced-custom-elements API from Freepik — 2 operation(s) for advanced-custom-elements.
-- [Freepik Analytics API](https://apis.io/apis/freepik/freepik-analytics-api/) — The Analytics API from Freepik — 6 operation(s) for analytics.
 - [Freepik Audio Isolation API](https://apis.io/apis/freepik/freepik-audio-isolation-api/) — The audio-isolation API from Freepik — 2 operation(s) for audio-isolation.
 - [Freepik Background Tasks API](https://apis.io/apis/freepik/freepik-background-tasks-api/) — The background_tasks API from Freepik — 23 operation(s) for background_tasks.
 - [Freepik Classifier API](https://apis.io/apis/freepik/freepik-classifier-api/) — The classifier API from Freepik — 1 operation(s) for classifier.
 - [Freepik Cloned Voices API](https://apis.io/apis/freepik/freepik-cloned-voices-api/) — The cloned-voices API from Freepik — 2 operation(s) for cloned-voices.
 - [Freepik Creations API](https://apis.io/apis/freepik/freepik-creations-api/) — The Creations API from Freepik — 1 operation(s) for creations.
 - [Freepik Flows API](https://apis.io/apis/freepik/freepik-flows-api/) — The flows API from Freepik — 5 operation(s) for flows.
-- [Freepik Icons API](https://apis.io/apis/freepik/freepik-icons-api/) — The Icons API from Freepik — 3 operation(s) for icons.
 - [Freepik Ideogram Image Edit API](https://apis.io/apis/freepik/freepik-ideogram-image-edit-api/) — The ideogram-image-edit API from Freepik — 2 operation(s) for ideogram-image-edit.
 - [Freepik Image Change Camera API](https://apis.io/apis/freepik/freepik-image-change-camera-api/) — The image-change-camera API from Freepik — 2 operation(s) for image-change-camera.
 - [Freepik Image Expand API](https://apis.io/apis/freepik/freepik-image-expand-api/) — The image-expand API from Freepik — 6 operation(s) for image-expand.
@@ -142,7 +139,6 @@ Everything profiled for Freepik is published on APIs.io rather than in this repo
 - [Freepik Video Upscaler API](https://apis.io/apis/freepik/freepik-video-upscaler-api/) — The video-upscaler API from Freepik — 3 operation(s) for video-upscaler.
 - [Freepik Video Upscaler Precision API](https://apis.io/apis/freepik/freepik-video-upscaler-precision-api/) — The video-upscaler-precision API from Freepik — 2 operation(s) for video-upscaler-precision.
 - [Freepik Video Upscaler Topaz API](https://apis.io/apis/freepik/freepik-video-upscaler-topaz-api/) — The video-upscaler-topaz API from Freepik — 2 operation(s) for video-upscaler-topaz.
-- [Freepik Videos API](https://apis.io/apis/freepik/freepik-videos-api/) — The Videos API from Freepik — 4 operation(s) for videos.
 - [Freepik Voiceover API](https://apis.io/apis/freepik/freepik-voiceover-api/) — The voiceover API from Freepik — 2 operation(s) for voiceover.
 - [Freepik API keys API](https://apis.io/apis/freepik/freepik-api-keys-api/) — API keys of your team.
 - [Freepik Audit logs API](https://apis.io/apis/freepik/freepik-audit-logs-api/) — Audit-log events and reports.
@@ -151,6 +147,11 @@ Everything profiled for Freepik is published on APIs.io rather than in this repo
 - [Freepik Members API](https://apis.io/apis/freepik/freepik-members-api/) — Members and invitations of your team.
 - [Freepik Permissions API](https://apis.io/apis/freepik/freepik-permissions-api/) — Tool permissions of the organization, groups and members.
 - [Freepik Stock audio API](https://apis.io/apis/freepik/freepik-stock-audio-api/) — The Stock audio API from Freepik, for stock audio.
+- [Freepik Video Depth API](https://apis.io/apis/freepik/freepik-video-depth-api/) — The video-depth API from Freepik, for video-depth.
+- [Freepik Analytics API](https://apis.io/apis/freepik/freepik-analytics-api/) — The Analytics API from Freepik, for analytics.
+- [Freepik Icons API](https://apis.io/apis/freepik/freepik-icons-api/) — The Icons API from Freepik, for icons.
+- [Freepik Resources API](https://apis.io/apis/freepik/freepik-resources-api/) — The Resources API from Freepik, for resources.
+- [Freepik Videos API](https://apis.io/apis/freepik/freepik-videos-api/) — The Videos API from Freepik, for videos.
 
 ### Published properties
 
@@ -174,12 +175,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Freepik Agentic Access](https://apis.io/agentic-access/freepik/freepik-agentic-access/)
 
-#### JSON Schema (114)
+#### JSON Schema (143)
 
 The data models the API reads and writes.
 
 - [advanced-custom-elements-request](https://apis.io/schemas/freepik/freepik-advanced-custom-elements-request/)
 - [apply_style_transfer_to_image_200_response](https://apis.io/schemas/freepik/freepik-apply-style-transfer-to-image-200-response/)
+- [AudioDownload](https://apis.io/schemas/freepik/freepik-audio-download/)
+- [AudioListMeta](https://apis.io/schemas/freepik/freepik-audio-list-meta/)
+- [AudioMusicTrack](https://apis.io/schemas/freepik/freepik-audio-music-track/)
+- [AudioSoundEffect](https://apis.io/schemas/freepik/freepik-audio-sound-effect/)
 - [change-camera-request](https://apis.io/schemas/freepik/freepik-change-camera-request/)
 - [classifier-request](https://apis.io/schemas/freepik/freepik-classifier-request/)
 - [create_cloned_voice_202_response](https://apis.io/schemas/freepik/freepik-create-cloned-voice-202-response/)
@@ -199,11 +204,7 @@ The data models the API reads and writes.
 - [get_image_to_prompt_task_status_200_response](https://apis.io/schemas/freepik/freepik-get-image-to-prompt-task-status-200-response/)
 - [getRecentCreations_200_response](https://apis.io/schemas/freepik/freepik-get-recent-creations-200-response/)
 - [get_resource_detail_by_id_200_response](https://apis.io/schemas/freepik/freepik-get-resource-detail-by-id-200-response/)
-- [get_style_transfer_task_status_200_response](https://apis.io/schemas/freepik/freepik-get-style-transfer-task-status-200-response/)
-- [Image to Video - WAN 2.7](https://apis.io/schemas/freepik/freepik-i2v-request/)
-- [image-expand-ideogram-request](https://apis.io/schemas/freepik/freepik-image-expand-ideogram-request/)
-- [image-expand-request](https://apis.io/schemas/freepik/freepik-image-expand-request/)
-- …and 89 more published on APIs.io
+- …and 118 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -260,10 +261,12 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.freepik.com/)
-- [Documentation](https://docs.freepik.com/)
+- [Documentation](https://docs.magnific.com/)
 - [Getting started](https://docs.magnific.com/quickstart)
 - [API reference](https://docs.magnific.com/introduction)
 - [Compliance](https://trust.magnific.com/)
+- [Terms of service](https://www.magnific.com/legal/terms-of-use)
+- [Privacy policy](https://www.magnific.com/legal/privacy)
 - [GitHub](https://github.com/freepik-company)
 
 ## API Evangelist rating
